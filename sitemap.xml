@@ -4,6 +4,9 @@
     <loc>https://catchtest.github.io/ThunderForceArchive/</loc>
   </url>
   <url>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/</loc>
+  </url>
+  <url>
     <loc>https://catchtest.github.io/ThunderForceArchive/tf1/characters/</loc>
   </url>
   <url>
@@ -11,9 +14,6 @@
   </url>
   <url>
     <loc>https://catchtest.github.io/ThunderForceArchive/tf1/gallery/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/</loc>
   </url>
   <url>
     <loc>https://catchtest.github.io/ThunderForceArchive/tf1/items/</loc>
@@ -25,40 +25,43 @@
     <loc>https://catchtest.github.io/ThunderForceArchive/tf1/skills/</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-1/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-1</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-2/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-2</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-3/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-3</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-4/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-4</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-5/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-5</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/mission-6/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/story/detail/index.html?id=mission-6</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-1/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-1</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-2/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-2</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-3/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-3</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-4/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-4</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-5/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-5</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/mission-6/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf1/walkthrough/detail/index.html?id=mission-6</loc>
+  </url>
+  <url>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/</loc>
   </url>
   <url>
     <loc>https://catchtest.github.io/ThunderForceArchive/tf2/characters/</loc>
@@ -70,9 +73,6 @@
     <loc>https://catchtest.github.io/ThunderForceArchive/tf2/gallery/</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/</loc>
-  </url>
-  <url>
     <loc>https://catchtest.github.io/ThunderForceArchive/tf2/items/</loc>
   </url>
   <url>
@@ -82,264 +82,33 @@
     <loc>https://catchtest.github.io/ThunderForceArchive/tf2/skills/</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/mission-1/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/detail/index.html?id=mission-1</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/mission-2/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/detail/index.html?id=mission-2</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/mission-3/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/detail/index.html?id=mission-3</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/mission-4/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/detail/index.html?id=mission-4</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/mission-5/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/detail/index.html?id=mission-5</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-01/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/detail/index.html?id=mission-1</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-02/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/detail/index.html?id=mission-2</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-03/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/detail/index.html?id=mission-3</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-04/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/detail/index.html?id=mission-4</loc>
   </url>
   <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-05/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-06/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-07/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-08/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-09/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-10/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-11/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-12/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-13/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-14/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg01-15/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-01/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-02/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-03/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-04/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-05/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-06/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-07/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-08/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-09/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg02-91/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-01/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-02/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-03/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-04/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-06/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-07/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-08/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-09/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-10/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-11/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-12/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-13/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-14/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-15/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-16/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-17/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-18/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-19/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-31/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-51/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg03-52/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-01/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-02/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-03/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-04/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-05/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-06/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-07/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-08/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-09/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-10/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-11/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-12/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-13/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-14/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-15/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-16/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-17/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg04-18/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-01/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-02/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-03/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-04/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-05/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-06/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-07/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-08/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-09/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-10/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-11/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-12/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/story/stg05-13/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/mission-1/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/mission-2/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/mission-3/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/mission-4/</loc>
-  </url>
-  <url>
-    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/mission-5/</loc>
+    <loc>https://catchtest.github.io/ThunderForceArchive/tf2/walkthrough/detail/index.html?id=mission-5</loc>
   </url>
 </urlset>
