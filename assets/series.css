@@ -42,30 +42,23 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: .35rem .6em;
   margin: 1rem 0 2.3rem;
   font-size: clamp(2.2rem, 5vw, 4.25rem);
+  font-weight: 900;
   line-height: 1.15;
   letter-spacing: .055em;
+  color: #d6e0ee;
 }
 
-.series-title { font-weight: 900; color: #abbfdb }
+.series-subtitle { font-size: .5em }
 
 @media (forced-colors: none) {
-  .series-title {
-    background: linear-gradient(#8fa9cf 6%, #c1d1e8 43%, #a8beda 49%, #7189af 54%, #a8bfdc 92%);
+  h1 span {
+    background: linear-gradient(#aabbd3, #e7edf5);
     background-clip: text;
     color: transparent;
-    filter: drop-shadow(0 2px #304a83) drop-shadow(0 4px 12px #02051a);
+    filter: drop-shadow(0 2px 2px #030b20b3);
   }
-}
-
-em {
-  color: #a3b6d2;
-  font-size: .45em;
-  font-style: normal;
-  font-weight: 500;
-  letter-spacing: .12em;
 }
 
 section {
@@ -95,22 +88,15 @@ section a:is(:hover, :focus-visible) {
 
 section a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
 
-/* Frame the logo area above the menu on each original title screen. */
 section img {
-  position: absolute;
-  top: 0;
-  left: 0;
   display: block;
   width: 100%;
+  height: 100%;
   opacity: .85;
-  transform: translateY(-4%);
   transition: opacity .22s;
 }
 
 section a:is(:hover, :focus-visible) img { opacity: 1 }
-
-/* The 800 × 600 title has a black border around a 640 × 480 viewport. */
-.tf1 img { width: 125%; left: -12.5%; transform: translateY(-10%) }
 
 @media (max-width: 600px) {
   main { padding-block: 1.75rem 2.75rem }
